@@ -88,13 +88,13 @@ export const galleryObjects = [
     },
 
     {
-        id: '8',
-        folder: '8',
-        html: 'index_8.html',
+        id: 'treno_natal_2020',
+        folder: 'treno_natal_2020',
+        html: 'index_treno_natal_2020.html',
         type: 'object',
-        status: 'coming',
-        titlePT: '8',
-        titleEN: '8',
+        status: 'published',
+        titlePT: 'NATAL 2026',
+        titleEN: '2026 CHRISTMAS',
         imagePT: 'por_vir_thumb.jpg',
         imageEN: 'por_vir_thumb_en.jpg'
     },
