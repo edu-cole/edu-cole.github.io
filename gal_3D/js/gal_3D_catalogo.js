@@ -95,8 +95,8 @@ export const galleryObjects = [
         status: 'published',
         titlePT: 'NATAL 2026',
         titleEN: '2026 CHRISTMAS',
-        imagePT: 'por_vir_thumb.jpg',
-        imageEN: 'por_vir_thumb_en.jpg'
+        imagePT: 'treno_natal_2020_thumb.jpg',
+        imageEN: 'treno_natal_2020_thumb.jpg'
     },
 
     {
